@@ -115,10 +115,10 @@ class game {
     }
 
     public String nickname() {
-        return this.name + " (" + toName(this.platform) + ") ";
+        return this.name + " (" + toName(this.platform) + ") .";
     }
     public String description() {
-        return this.name + ", on the " + toName(this.platform) + ", is a " + this.rating + " star " + toName(this.category) + " game that costs $" + this.cost;
+        return this.name + ", on the " + toName(this.platform) + ", is a " + this.rating + " star " + toName(this.category) + " game that costs $" + this.cost + ".";
     }
     public String toString() {
         return nickname();
@@ -149,8 +149,8 @@ public class test_game {
 
         for(int z = 0; z < 9; z++){
             System.out.println();
-            System.out.println(arrayGames[z].nickname());
             System.out.println(arrayGames[z].description());
+            System.out.println(arrayGames[z].nickname());
             System.out.println();
         }
         
