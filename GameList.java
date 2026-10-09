@@ -2,13 +2,13 @@
 public class GameList {
     private class Node {
         public Node next;
-        public game value;
+        public Game value;
 
-        public Node (game initValue) {
+        public Node (Game initValue) {
             this.value = initValue;
             this.next = null;
         }
-        public Node (game initValue, Node initNext) {
+        public Node (Game initValue, Node initNext) {
             this.value = initValue;
             this.next = initNext;
         }
@@ -20,6 +20,6 @@ public class GameList {
         return "Arthur J. Garcia is the creator of this node class";
     }
     public void addHead(){
-        
+
     }
 }

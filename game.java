@@ -30,7 +30,7 @@ enum Platform {
 }
 
 
-public class game {
+public class Game {
     public int id;
     public String name;
     public Platform platform;
@@ -105,7 +105,7 @@ public class game {
 
     }
 
-    game(int id, String name, Category category, Platform platform, int rating, int cost) {
+    Game(int id, String name, Category category, Platform platform, int rating, int cost) {
         this.id = id;
         this.name = name;
         this.category = category;
