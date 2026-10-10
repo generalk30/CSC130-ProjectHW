@@ -6,6 +6,7 @@ enum Category {
     RPG,
     PUZZLE,
     SPORTS,
+    SANDBOX,
     OTHER
 }
 enum Platform {
@@ -26,6 +27,8 @@ enum Platform {
     XBOX_360,
     XBOX_ONE,
     XBOX_X,
+    STEAM,
+    NINTENDO_SWITCH,
     OTHER
 }
 
@@ -55,6 +58,8 @@ public class Game {
                 return "Puzzle";
             case SPORTS:
                 return "Sports";
+            case SANDBOX:
+                return "Sandbox";
             case OTHER:
                 return "Other";
             default:
@@ -97,6 +102,10 @@ public class Game {
                 return "Xbox One";
             case XBOX_X:
                 return "Xbox X";
+            case STEAM:
+                return "Steam launcher";
+            case NINTENDO_SWITCH:
+                return "Nintendo Switch";
             case OTHER:
                 return "Other";
             default:
@@ -115,15 +124,14 @@ public class Game {
     }
 
     public String nickname() {
-        return this.name + " (" + toName(this.platform) + ") .";
+        return this.name + " (" + toName(this.platform) + ").";
     }
     public String description() {
-        return this.name + ", on the " + toName(this.platform) + ", is a " + this.rating + " star " + toName(this.category) + " game that costs $" + this.cost + ".";
+        return this.name + ", on the " + toName(this.platform) + ", is a " + this.rating + " star " + toName(this.category) + " game that costs $" + this.cost;
     }
     public String toString() {
         return nickname();
     }
-
 }
 
 
