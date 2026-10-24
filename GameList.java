@@ -79,7 +79,7 @@ public class GameList {
         
         while (current != null){
             if (current.value.category == initCategory){
-                output.addHead(current.value);
+                output.addTail(current.value);
             }
             current = current.next;
         }
@@ -92,7 +92,7 @@ public class GameList {
         
         while (current != null){
             if (current.value.platform == initPlatform){
-                output.addHead(current.value);
+                output.addTail(current.value);
             }
             current = current.next;
         }

@@ -69,7 +69,7 @@ public class Game {
     private String toName(Platform platform) {
         switch (platform) {
             case ARCADE:
-                return "Arcad4e";
+                return "Arcade";
             case ATARI_2600:
                 return "Atari 2600";
             case DOS:
