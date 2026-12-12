@@ -1,6 +1,6 @@
 
 public class GameList {
-    private class Node {
+    private class Node {    
         public Node next;
         public Game value;
 

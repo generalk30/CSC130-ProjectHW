@@ -22,7 +22,7 @@ public class TestGame {
         //#9
         Game keen = new Game(72479, "Commander Keen", Category.PLATFORM, Platform.DOS, 3, 25);
         //#10
-        Game goldenEye = new Game(17837, "GoldenEye 007", Category.ACTION, Platform.NINTENDO_64, 5, 40);
+        Game goldenEye = new Game(12009, "GoldenEye 007", Category.ACTION, Platform.NINTENDO_64, 5, 40);
         //#11
         Game halo2 = new Game(17837, "Halo 2", Category.ACTION, Platform.XBOX, 5, 45);
         //#12
@@ -40,6 +40,8 @@ public class TestGame {
         Game terria = new Game(61873, "Terria", Category.SANDBOX, Platform.STEAM, 5, 5);
         //#18
         Game gow = new Game(63827, "God of War Ragnarok", Category.ADVENTURE, Platform.PLAYSTATION_5, 5, 70);
+        Game gta = new Game(12132, "Grand Theft Auto 6", Category.ACTION, Platform.PLAYSTATION_5, 5, 70);
+        Game aot = new Game(48321, "Attack on Titan 3", Category.ACTION, Platform.STEAM, 4, 70);
         
 
         /*
@@ -110,7 +112,8 @@ public class TestGame {
         System.out.println(games.toString());
         */
 
-        /* -----   Project 2   ----- */
+        /* -----   Project 3   ----- */
+        /*
         Game[] arrayGames = {spiderman, mario, astro, infamous, gow, sonic, nba, mario3, fable2, keen, goldenEye, halo2, minecraft, resident, tekken, fortnite, phasmo, terria};
         
         Arcade tournament = new Arcade();
@@ -139,6 +142,23 @@ public class TestGame {
         while (!tournament.donePlaying()) {
             System.out.println(tournament.playNext());
         }
-    }
+        */
+        /* -----   Project 4   ----- */
+        Game[] arrayGames = {spiderman, mario, astro, infamous, gow, sonic, nba, mario3, fable2, keen, goldenEye, halo2, minecraft, resident, tekken, fortnite, phasmo, terria, gta, aot};
 
+        GameBinaryTree gameTree = new GameBinaryTree();
+        
+        for(int i = 0; i < 20; i++){
+            gameTree.add(arrayGames[i]);
+        }
+
+        System.out.println(gameTree.toTextDrawing());
+
+        System.out.println(gameTree.toGameList(Category.ACTION));
+
+        System.out.println();
+
+        System.out.println(gameTree.toGameList(Platform.PLAYSTATION_5));
+
+    }
 }
